@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# Working files
+tmp/
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# User config (kept in ~/.config, but ignore if accidentally created locally)
+config.json
